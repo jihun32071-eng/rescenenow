@@ -328,361 +328,9 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-11-30T13:22:02.573Z",
+      "attemptedAt": "2026-12-01T04:09:06.784Z",
       "raw": {
         "events": [
-          {
-            "id": "6ac0dfe7015621443851b99b",
-            "title": "The 4th Mini Album [PULSE]",
-            "label": {
-              "id": "67ad882c12f28a75033a8c27",
-              "name": "기념일",
-              "color": "#E8A4D7"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-03"
-          },
-          {
-            "id": "6ace5948b37fff3eec685ced",
-            "title": "[PULSE] SHOWCASE",
-            "label": {
-              "id": "67ad882c12f28a75033a8c27",
-              "name": "기념일",
-              "color": "#E8A4D7"
-            },
-            "allDay": false,
-            "startAt": "2026-11-03T11:00:00Z"
-          },
-          {
-            "id": "6aeabe5d5ba3d32fb9ccab77",
-            "title": "MBC <쇼!음악중심> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-04T21:00:00Z"
-          },
-          {
-            "id": "6aeabdec5e04b81dc54f256a",
-            "title": "SBS <인기가요> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-05T01:30:00Z"
-          },
-          {
-            "id": "6aeb1b00a46d723d189054e1",
-            "title": "KBS2 <뮤직뱅크> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-05T21:00:00Z"
-          },
-          {
-            "id": "6aeb1a6f5e04b81dc54f2630",
-            "title": "KBS2 <뮤직뱅크>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-06T07:45:00Z"
-          },
-          {
-            "id": "6aed5ffbb4515616f2a91868",
-            "title": "MBC <쇼!음악중심> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-06T21:45:00Z"
-          },
-          {
-            "id": "6a3e7e069f69517347795cee",
-            "title": "2026 KGMA (코리아 그랜드 뮤직 어워즈)",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-07"
-          },
-          {
-            "id": "6aed5f75b4515616f2a91866",
-            "title": "SBS <인기가요> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-07T21:25:00Z"
-          },
-          {
-            "id": "6aed5f9fb4515616f2a91867",
-            "title": "SBS <인기가요>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-08T06:10:00Z"
-          },
-          {
-            "id": "6ae8b3bd5e04b81dc54f220e",
-            "title": "[PULSE] 대면/영상통화 팬사인회 by MAKESTAR",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-11-08T09:30:00Z"
-          },
-          {
-            "id": "6af175a75e04b81dc54f3997",
-            "title": "SBS M <더 쇼> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-09T22:25:00Z"
-          },
-          {
-            "id": "6af175e1a46d723d189056f5",
-            "title": "SBS M <더 쇼> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-10T04:20:00Z"
-          },
-          {
-            "id": "6af17804a46d723d189056fc",
-            "title": "SBS M <더 쇼>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-10T09:00:00Z"
-          },
-          {
-            "id": "6af162a2a46d723d189056e9",
-            "title": "MBC M <쇼! 챔피언> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-10T21:00:00Z"
-          },
-          {
-            "id": "6af162d3a46d723d189056ea",
-            "title": "MBC M <쇼! 챔피언> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-11T03:50:00Z"
-          },
-          {
-            "id": "6af16317a46d723d189056eb",
-            "title": "MBC M <쇼! 챔피언>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-11T08:00:00Z"
-          },
-          {
-            "id": "6af47819c920f3638b52225c",
-            "title": "BIODANCE 대면 팬사인회",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-12"
-          },
-          {
-            "id": "6af47175c920f3638b522257",
-            "title": "KBS2 <뮤직뱅크>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-13T08:10:00Z"
-          },
-          {
-            "id": "6adc11ce13e68b02d4a6b14a",
-            "title": "2026 멜론 뮤직 어워드 (MMA)",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-14"
-          },
-          {
-            "id": "6af5486d16bd0539d8e6ba15",
-            "title": "MBC <쇼음악중심> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-14T01:00:00Z"
-          },
-          {
-            "id": "6af69ac5b12b5508a503cc7b",
-            "title": "SBS <인기가요> 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-14T23:30:00Z"
-          },
-          {
-            "id": "6af69afeb12b5508a503cc7c",
-            "title": "SBS <인기가요>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-11-15T06:15:00Z"
-          },
-          {
-            "id": "6ae4ba84a46d723d18905122",
-            "title": "2026 MAMA AWARDS (OSAKA)",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-20"
-          },
-          {
-            "id": "6ae4ae265e04b81dc54f1e11",
-            "title": "[PULSE] 대면/영상통화 팬사인회 by MAKESTAR",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-11-22T04:00:00Z"
-          },
-          {
-            "id": "6af7e663290d6361dc478204",
-            "title": "멜론 STAGE 99",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-24"
-          },
-          {
-            "id": "6b02343e7dada20be5d084e4",
-            "title": "할리스 미니 팬미팅",
-            "label": {
-              "id": "67ad882c12f28a75033a8c25",
-              "name": "행사",
-              "color": "#BAE3AB"
-            },
-            "allDay": false,
-            "startAt": "2026-11-25T06:30:00Z"
-          },
-          {
-            "id": "6b023361946e254a8ebc928b",
-            "title": "디즈니 <헥스:마녀왕국> 스페셜 무대인사",
-            "label": {
-              "id": "67ad882c12f28a75033a8c25",
-              "name": "행사",
-              "color": "#BAE3AB"
-            },
-            "allDay": false,
-            "startAt": "2026-11-25T09:25:00Z"
-          },
-          {
-            "id": "6a723ca8ecba71370c377686",
-            "title": "🎉 HAPPY ZENA DAY",
-            "label": {
-              "id": "67ad882c12f28a75033a8c27",
-              "name": "기념일",
-              "color": "#E8A4D7"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-27"
-          },
-          {
-            "id": "6ae5ef3d5ba3d32fb9cca86f",
-            "title": "[PULSE] 영상통화/대면 팬사인회 by WITHMUU",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-11-27T09:30:00Z"
-          },
-          {
-            "id": "6a723cc4ecba71370c377687",
-            "title": "🎉 HAPPY MINAMI DAY",
-            "label": {
-              "id": "67ad882c12f28a75033a8c27",
-              "name": "기념일",
-              "color": "#E8A4D7"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-11-29"
-          },
-          {
-            "id": "6ae8b5f0a46d723d18905224",
-            "title": "[PULSE] 대면/영상통화 팬사인회 by WHOSFAN",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-11-29T05:00:00Z"
-          },
           {
             "id": "6b002a95a938105b2805bb9b",
             "title": "와키윌리 팝업스토어",
@@ -753,12 +401,6 @@
         ],
         "months": [
           {
-            "month": "2026-11",
-            "stale": false,
-            "error": null,
-            "empty": false
-          },
-          {
             "month": "2026-12",
             "stale": false,
             "error": null,
@@ -775,21 +417,27 @@
             "stale": false,
             "error": null,
             "empty": false
+          },
+          {
+            "month": "2027-03",
+            "stale": false,
+            "error": null,
+            "empty": false
           }
         ]
       },
-      "checkedAt": "2026-11-30T13:22:02.573Z",
+      "checkedAt": "2026-12-01T04:09:06.784Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-11-30T13:22:02.538Z",
-    "completedAt": "2026-11-30T13:22:06.462Z",
+    "attemptedAt": "2026-12-01T04:09:06.741Z",
+    "completedAt": "2026-12-01T04:09:13.089Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-11-30T13:52:06.462Z",
+    "nextCheckAt": "2026-12-01T04:39:13.089Z",
     "hasErrors": false,
     "persistenceError": null
   }
