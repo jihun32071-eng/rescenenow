@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-04T19:24:14.205Z",
+      "attemptedAt": "2026-12-05T02:01:41.606Z",
       "raw": {
         "events": [
           {
@@ -388,6 +388,17 @@
             "startAtAllDay": "2026-12-13"
           },
           {
+            "id": "6b135b5d9daac861d1f1e6f9",
+            "title": "[PULSE] 대면/영상통화 팬사인회 by MYSTAR GOODS",
+            "label": {
+              "id": "67ad882c12f28a75033a8c26",
+              "name": "팬사인회",
+              "color": "#EEB1B1"
+            },
+            "allDay": false,
+            "startAt": "2026-12-19T06:00:00Z"
+          },
+          {
             "id": "6af50e7574c3d63faa38c626",
             "title": "2026 SBS 가요대전",
             "label": {
@@ -426,18 +437,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-04T19:24:14.205Z",
+      "checkedAt": "2026-12-05T02:01:41.606Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-04T19:24:14.135Z",
-    "completedAt": "2026-12-04T19:24:16.433Z",
+    "attemptedAt": "2026-12-05T02:01:41.567Z",
+    "completedAt": "2026-12-05T02:01:51.740Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-04T19:54:16.433Z",
+    "nextCheckAt": "2026-12-05T02:31:51.740Z",
     "hasErrors": false,
     "persistenceError": null
   }
