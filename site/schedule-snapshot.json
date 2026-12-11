@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-11T01:56:32.897Z",
+      "attemptedAt": "2026-12-11T17:58:53.213Z",
       "raw": {
         "events": [
           {
@@ -377,8 +377,19 @@
             "startAt": "2026-12-10T11:30:00Z"
           },
           {
+            "id": "6b1bc40ecec03038848ccd90",
+            "title": "MBC <놀면 뭐하니? '95 서울가요제>",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-12T09:30:00Z"
+          },
+          {
             "id": "6adc139b5aa3932ecf5898af",
-            "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN",
+            "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
             "label": {
               "id": "67ad882c12f28a75033a8c23",
               "name": "방송",
@@ -400,14 +411,48 @@
           },
           {
             "id": "6af50e7574c3d63faa38c626",
-            "title": "2026 SBS 가요대전",
+            "title": "2026 SBS 가요대전 30th",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": true,
+            "startAtAllDay": "2026-12-24"
+          },
+          {
+            "id": "6b1bc554cec03038848ccd91",
+            "title": "2026 MBC 방송연예대상",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-29T11:50:00Z"
+          },
+          {
+            "id": "6b1bc230cec03038848ccd89",
+            "title": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>",
             "label": {
               "id": "67ad882c12f28a75033a8c28",
               "name": "공연",
               "color": "#A0DEEF"
             },
             "allDay": true,
-            "startAtAllDay": "2026-12-24"
+            "startAtAllDay": "2027-02-19",
+            "endAtAllDay": "2027-02-21"
+          },
+          {
+            "id": "6b1bc273cec03038848ccd8a",
+            "title": "🎂 RESCENE 3RD ANNIVERSARY 🎂",
+            "label": {
+              "id": "67ad882c12f28a75033a8c27",
+              "name": "기념일",
+              "color": "#E8A4D7"
+            },
+            "allDay": true,
+            "startAtAllDay": "2027-03-26"
           }
         ],
         "months": [
@@ -437,18 +482,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-11T01:56:32.897Z",
+      "checkedAt": "2026-12-11T17:58:53.213Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-11T01:56:32.812Z",
-    "completedAt": "2026-12-11T01:56:35.477Z",
+    "attemptedAt": "2026-12-11T17:58:53.130Z",
+    "completedAt": "2026-12-11T17:59:00.354Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-11T02:26:35.477Z",
+    "nextCheckAt": "2026-12-11T18:29:00.354Z",
     "hasErrors": false,
     "persistenceError": null
   }
