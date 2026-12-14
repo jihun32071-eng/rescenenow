@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-14T05:35:22.731Z",
+      "attemptedAt": "2026-12-14T23:20:25.357Z",
       "raw": {
         "events": [
           {
@@ -432,6 +432,28 @@
             "startAt": "2026-12-29T11:50:00Z"
           },
           {
+            "id": "6b1ff66923e427634b1f403b",
+            "title": "2026 MBC 가요대제전",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": true,
+            "startAtAllDay": "2026-12-31"
+          },
+          {
+            "id": "6ae5f6475e04b81dc54f1f05",
+            "title": "[PULSE] 대면/영상통화 팬사인회 by MUSIC&DRAMA",
+            "label": {
+              "id": "67ad882c12f28a75033a8c26",
+              "name": "팬사인회",
+              "color": "#EEB1B1"
+            },
+            "allDay": false,
+            "startAt": "2027-01-31T09:00:00Z"
+          },
+          {
             "id": "6b1bc230cec03038848ccd89",
             "title": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING>",
             "label": {
@@ -482,18 +504,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-14T05:35:22.731Z",
+      "checkedAt": "2026-12-14T23:20:25.357Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-14T05:35:22.691Z",
-    "completedAt": "2026-12-14T05:35:30.644Z",
+    "attemptedAt": "2026-12-14T23:20:25.313Z",
+    "completedAt": "2026-12-14T23:20:27.159Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-14T06:05:30.644Z",
+    "nextCheckAt": "2026-12-14T23:50:27.159Z",
     "hasErrors": false,
     "persistenceError": null
   }
