@@ -328,12 +328,12 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-18T08:06:18.775Z",
+      "attemptedAt": "2026-12-18T14:57:16.867Z",
       "raw": {
         "events": [
           {
             "id": "6b002a95a938105b2805bb9b",
-            "title": "와키윌리 팝업스토어",
+            "title": "와키윌리 X 원이 팝업 - 윈터 홈파티",
             "label": {
               "id": "67ad882c12f28a75033a8c25",
               "name": "행사",
@@ -391,12 +391,34 @@
             "id": "6adc139b5aa3932ecf5898af",
             "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
             "label": {
+              "id": "67ad882c12f28a75033a8c28",
+              "name": "공연",
+              "color": "#A0DEEF"
+            },
+            "allDay": true,
+            "startAtAllDay": "2026-12-13"
+          },
+          {
+            "id": "6b254520294fb048de2c3a1a",
+            "title": "Mnet <MY FIRST MAMA>",
+            "label": {
               "id": "67ad882c12f28a75033a8c23",
               "name": "방송",
               "color": "#F4BDA6"
             },
-            "allDay": true,
-            "startAtAllDay": "2026-12-13"
+            "allDay": false,
+            "startAt": "2026-12-14T09:00:00Z"
+          },
+          {
+            "id": "6b253e482ed338050cf9724f",
+            "title": "ENA  <카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (카우몰)",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-18T11:30:00Z"
           },
           {
             "id": "6b135b5d9daac861d1f1e6f9",
@@ -413,16 +435,27 @@
             "id": "6af50e7574c3d63faa38c626",
             "title": "2026 SBS 가요대전 30th",
             "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
+              "id": "67ad882c12f28a75033a8c28",
+              "name": "공연",
+              "color": "#A0DEEF"
             },
             "allDay": true,
             "startAtAllDay": "2026-12-24"
           },
           {
+            "id": "6b2546ca294fb048de2c3a1b",
+            "title": "40주년 2026 KBS 연예대상 축하 공연",
+            "label": {
+              "id": "67ad882c12f28a75033a8c28",
+              "name": "공연",
+              "color": "#A0DEEF"
+            },
+            "allDay": false,
+            "startAt": "2026-12-26T12:20:00Z"
+          },
+          {
             "id": "6b1bc554cec03038848ccd91",
-            "title": "2026 MBC 방송연예대상",
+            "title": "2026 MBC 방송연예대상 MC&시상자",
             "label": {
               "id": "67ad882c12f28a75033a8c23",
               "name": "방송",
@@ -432,15 +465,48 @@
             "startAt": "2026-12-29T11:50:00Z"
           },
           {
-            "id": "6b1ff66923e427634b1f403b",
-            "title": "2026 MBC 가요대제전",
+            "id": "6b254087294fb048de2c3a18",
+            "title": "KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN>",
             "label": {
               "id": "67ad882c12f28a75033a8c23",
               "name": "방송",
               "color": "#F4BDA6"
             },
+            "allDay": false,
+            "startAt": "2026-12-30T11:30:00Z"
+          },
+          {
+            "id": "6b1ff66923e427634b1f403b",
+            "title": "2026 MBC 가요대제전",
+            "label": {
+              "id": "67ad882c12f28a75033a8c28",
+              "name": "공연",
+              "color": "#A0DEEF"
+            },
             "allDay": true,
             "startAtAllDay": "2026-12-31"
+          },
+          {
+            "id": "6b253f062ed338050cf97250",
+            "title": "제41회 골든디스크 어워즈",
+            "label": {
+              "id": "67ad882c12f28a75033a8c28",
+              "name": "공연",
+              "color": "#A0DEEF"
+            },
+            "allDay": false,
+            "startAt": "2027-01-10T11:00:00Z"
+          },
+          {
+            "id": "6b253f8f294fb048de2c3a17",
+            "title": "제3회 디 어워즈 (D AWARDS 2027)",
+            "label": {
+              "id": "67ad882c12f28a75033a8c28",
+              "name": "공연",
+              "color": "#A0DEEF"
+            },
+            "allDay": true,
+            "startAtAllDay": "2027-01-16"
           },
           {
             "id": "6ae5f6475e04b81dc54f1f05",
@@ -504,18 +570,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-18T08:06:18.775Z",
+      "checkedAt": "2026-12-18T14:57:16.867Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-18T08:06:18.737Z",
-    "completedAt": "2026-12-18T08:06:20.213Z",
+    "attemptedAt": "2026-12-18T14:57:16.820Z",
+    "completedAt": "2026-12-18T14:57:18.720Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-18T08:36:20.213Z",
+    "nextCheckAt": "2026-12-18T15:27:18.720Z",
     "hasErrors": false,
     "persistenceError": null
   }
