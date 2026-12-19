@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-19T02:36:49.317Z",
+      "attemptedAt": "2026-12-19T08:32:47.171Z",
       "raw": {
         "events": [
           {
@@ -430,6 +430,17 @@
             },
             "allDay": false,
             "startAt": "2026-12-19T06:00:00Z"
+          },
+          {
+            "id": "6b2624d66b56d679f264eb77",
+            "title": "MBC <놀면 뭐하니? '95 서울가요제>",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-19T09:30:00Z"
           },
           {
             "id": "6af50e7574c3d63faa38c626",
@@ -570,18 +581,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-19T02:36:49.317Z",
+      "checkedAt": "2026-12-19T08:32:47.171Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-19T02:36:49.273Z",
-    "completedAt": "2026-12-19T02:36:49.841Z",
+    "attemptedAt": "2026-12-19T08:32:47.125Z",
+    "completedAt": "2026-12-19T08:32:47.691Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-19T03:06:49.841Z",
+    "nextCheckAt": "2026-12-19T09:02:47.691Z",
     "hasErrors": false,
     "persistenceError": null
   }
