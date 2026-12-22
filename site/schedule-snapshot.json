@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-22T06:33:15.496Z",
+      "attemptedAt": "2026-12-22T14:32:43.568Z",
       "raw": {
         "events": [
           {
@@ -450,8 +450,8 @@
               "name": "공연",
               "color": "#A0DEEF"
             },
-            "allDay": true,
-            "startAtAllDay": "2026-12-24"
+            "allDay": false,
+            "startAt": "2026-12-24T07:30:00Z"
           },
           {
             "id": "6b2546ca294fb048de2c3a1b",
@@ -527,8 +527,8 @@
               "name": "공연",
               "color": "#A0DEEF"
             },
-            "allDay": true,
-            "startAtAllDay": "2026-12-31"
+            "allDay": false,
+            "startAt": "2026-12-31T11:50:00Z"
           },
           {
             "id": "6b253f062ed338050cf97250",
@@ -614,18 +614,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-22T06:33:15.496Z",
+      "checkedAt": "2026-12-22T14:32:43.568Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-22T06:33:15.459Z",
-    "completedAt": "2026-12-22T06:33:20.597Z",
+    "attemptedAt": "2026-12-22T14:32:43.519Z",
+    "completedAt": "2026-12-22T14:32:46.797Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-22T07:03:20.597Z",
+    "nextCheckAt": "2026-12-22T15:02:46.797Z",
     "hasErrors": false,
     "persistenceError": null
   }
