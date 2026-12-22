@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-21T23:47:09.695Z",
+      "attemptedAt": "2026-12-22T06:33:15.496Z",
       "raw": {
         "events": [
           {
@@ -465,6 +465,17 @@
             "startAt": "2026-12-26T12:20:00Z"
           },
           {
+            "id": "6b2a1072cc7f1f2547bff0b5",
+            "title": "2026 MBC 가요대제전 사전 녹화",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-29T01:00:00Z"
+          },
+          {
             "id": "6b1bc554cec03038848ccd91",
             "title": "2026 MBC 방송연예대상 MC&시상자",
             "label": {
@@ -474,6 +485,28 @@
             },
             "allDay": false,
             "startAt": "2026-12-29T11:50:00Z"
+          },
+          {
+            "id": "6b29e6b8d9d9fa45b643394a",
+            "title": "2026 MBC 가요대제전 미나미 스페셜 무대 사전 녹화",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-30T05:00:00Z"
+          },
+          {
+            "id": "6b29e6e3cc7f1f2547bff035",
+            "title": "2026 MBC 가요대제전 메이&제나 스페셜 무대 사전 녹화",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-30T06:30:00Z"
           },
           {
             "id": "6b254087294fb048de2c3a18",
@@ -581,18 +614,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-21T23:47:09.695Z",
+      "checkedAt": "2026-12-22T06:33:15.496Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-21T23:47:09.659Z",
-    "completedAt": "2026-12-21T23:47:11.506Z",
+    "attemptedAt": "2026-12-22T06:33:15.459Z",
+    "completedAt": "2026-12-22T06:33:20.597Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-22T00:17:11.506Z",
+    "nextCheckAt": "2026-12-22T07:03:20.597Z",
     "hasErrors": false,
     "persistenceError": null
   }
