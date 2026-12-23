@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-23T00:41:39.214Z",
+      "attemptedAt": "2026-12-23T07:06:03.629Z",
       "raw": {
         "events": [
           {
@@ -614,18 +614,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-23T00:41:39.214Z",
+      "checkedAt": "2026-12-23T07:06:03.629Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-23T00:41:39.132Z",
-    "completedAt": "2026-12-23T00:41:41.563Z",
+    "attemptedAt": "2026-12-23T07:06:03.542Z",
+    "completedAt": "2026-12-23T07:06:08.121Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-23T01:11:41.563Z",
+    "nextCheckAt": "2026-12-23T07:36:08.121Z",
     "hasErrors": false,
     "persistenceError": null
   }
