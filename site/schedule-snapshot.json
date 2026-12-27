@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-27T02:27:29.002Z",
+      "attemptedAt": "2026-12-27T09:21:21.640Z",
       "raw": {
         "events": [
           {
@@ -465,6 +465,17 @@
             "startAt": "2026-12-26T12:20:00Z"
           },
           {
+            "id": "6b308b7c5b933a24b389a0d6",
+            "title": "[2027 시즌그리팅] 대면 팬사인회 by 위드뮤",
+            "label": {
+              "id": "67ad882c12f28a75033a8c26",
+              "name": "팬사인회",
+              "color": "#EEB1B1"
+            },
+            "allDay": false,
+            "startAt": "2026-12-27T06:00:00Z"
+          },
+          {
             "id": "6b2a1072cc7f1f2547bff0b5",
             "title": "2026 MBC 가요대제전 사전 녹화",
             "label": {
@@ -529,6 +540,17 @@
             },
             "allDay": false,
             "startAt": "2026-12-31T11:50:00Z"
+          },
+          {
+            "id": "6b30d74c7d80b527df5a9a1d",
+            "title": "MBC <전지적 참견 시점>",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2027-01-02T14:10:00Z"
           },
           {
             "id": "6b253f062ed338050cf97250",
@@ -614,18 +636,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-27T02:27:29.002Z",
+      "checkedAt": "2026-12-27T09:21:21.640Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-27T02:27:28.966Z",
-    "completedAt": "2026-12-27T02:27:30.667Z",
+    "attemptedAt": "2026-12-27T09:21:21.616Z",
+    "completedAt": "2026-12-27T09:21:22.216Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-27T02:57:30.667Z",
+    "nextCheckAt": "2026-12-27T09:51:22.216Z",
     "hasErrors": false,
     "persistenceError": null
   }
