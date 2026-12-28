@@ -328,7 +328,7 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-28T07:57:55.392Z",
+      "attemptedAt": "2026-12-28T18:53:52.784Z",
       "raw": {
         "events": [
           {
@@ -531,6 +531,17 @@
             "startAt": "2026-12-30T11:30:00Z"
           },
           {
+            "id": "6b32211b7d80b527df5a9ab0",
+            "title": "2026 SBS 연예대상 축하 공연",
+            "label": {
+              "id": "67ad882c12f28a75033a8c23",
+              "name": "방송",
+              "color": "#F4BDA6"
+            },
+            "allDay": false,
+            "startAt": "2026-12-30T11:50:00Z"
+          },
+          {
             "id": "6b1ff66923e427634b1f403b",
             "title": "2026 MBC 가요대제전",
             "label": {
@@ -636,18 +647,18 @@
           }
         ]
       },
-      "checkedAt": "2026-12-28T07:57:55.392Z",
+      "checkedAt": "2026-12-28T18:53:52.784Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-28T07:57:55.357Z",
-    "completedAt": "2026-12-28T07:58:04.055Z",
+    "attemptedAt": "2026-12-28T18:53:52.742Z",
+    "completedAt": "2026-12-28T18:53:58.860Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-28T08:28:04.055Z",
+    "nextCheckAt": "2026-12-28T19:23:58.860Z",
     "hasErrors": false,
     "persistenceError": null
   }
