@@ -328,230 +328,9 @@
       "type": "mnetplus",
       "url": "https://artist.mnetplus.world/svc/stg/rescene-official/space/api/v1/calendar",
       "webUrl": "https://artist.mnetplus.world/main/stg/rescene-official/schedule",
-      "attemptedAt": "2026-12-31T07:53:08.651Z",
+      "attemptedAt": "2026-12-31T16:17:55.281Z",
       "raw": {
         "events": [
-          {
-            "id": "6b002a95a938105b2805bb9b",
-            "title": "와키윌리 X 원이 팝업 - 윈터 홈파티",
-            "label": {
-              "id": "67ad882c12f28a75033a8c25",
-              "name": "행사",
-              "color": "#BAE3AB"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-12-01"
-          },
-          {
-            "id": "6a98f652301866263741bcec",
-            "title": "AAA 2026 in Kaohsiung",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-12-05",
-            "endAtAllDay": "2026-12-06"
-          },
-          {
-            "id": "6ae5f5805e04b81dc54f1f02",
-            "title": "[PULSE] 영상통화 팬사인회 by WITHMUU",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-12-08T11:00:00Z"
-          },
-          {
-            "id": "6ae5f5c95e04b81dc54f1f04",
-            "title": "[PULSE] 영상통화 팬사인회 by WITHMUU",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-12-10T11:30:00Z"
-          },
-          {
-            "id": "6b1bc40ecec03038848ccd90",
-            "title": "MBC <놀면 뭐하니? '95 서울가요제>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-12T09:30:00Z"
-          },
-          {
-            "id": "6adc139b5aa3932ecf5898af",
-            "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": true,
-            "startAtAllDay": "2026-12-13"
-          },
-          {
-            "id": "6b254520294fb048de2c3a1a",
-            "title": "Mnet <MY FIRST MAMA>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-14T09:00:00Z"
-          },
-          {
-            "id": "6b253e482ed338050cf9724f",
-            "title": "ENA  <카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (카우몰)",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-18T11:30:00Z"
-          },
-          {
-            "id": "6b135b5d9daac861d1f1e6f9",
-            "title": "[PULSE] 대면/영상통화 팬사인회 by MYSTAR GOODS",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-12-19T06:00:00Z"
-          },
-          {
-            "id": "6b2624d66b56d679f264eb77",
-            "title": "MBC <놀면 뭐하니? '95 서울가요제>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-19T09:30:00Z"
-          },
-          {
-            "id": "6af50e7574c3d63faa38c626",
-            "title": "2026 SBS 가요대전 30th",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": false,
-            "startAt": "2026-12-24T07:30:00Z"
-          },
-          {
-            "id": "6b2546ca294fb048de2c3a1b",
-            "title": "40주년 2026 KBS 연예대상 축하 공연",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": false,
-            "startAt": "2026-12-26T12:20:00Z"
-          },
-          {
-            "id": "6b308b7c5b933a24b389a0d6",
-            "title": "[2027 시즌그리팅] 대면 팬사인회 by 위드뮤",
-            "label": {
-              "id": "67ad882c12f28a75033a8c26",
-              "name": "팬사인회",
-              "color": "#EEB1B1"
-            },
-            "allDay": false,
-            "startAt": "2026-12-27T06:00:00Z"
-          },
-          {
-            "id": "6b2a1072cc7f1f2547bff0b5",
-            "title": "2026 MBC 가요대제전 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-29T01:00:00Z"
-          },
-          {
-            "id": "6b1bc554cec03038848ccd91",
-            "title": "2026 MBC 방송연예대상 MC&시상자",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-29T11:50:00Z"
-          },
-          {
-            "id": "6b29e6b8d9d9fa45b643394a",
-            "title": "2026 MBC 가요대제전 미나미 스페셜 무대 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-30T05:00:00Z"
-          },
-          {
-            "id": "6b29e6e3cc7f1f2547bff035",
-            "title": "2026 MBC 가요대제전 메이&제나 스페셜 무대 사전 녹화",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-30T06:30:00Z"
-          },
-          {
-            "id": "6b254087294fb048de2c3a18",
-            "title": "KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN>",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-30T11:30:00Z"
-          },
-          {
-            "id": "6b32211b7d80b527df5a9ab0",
-            "title": "2026 SBS 연예대상 축하 공연",
-            "label": {
-              "id": "67ad882c12f28a75033a8c23",
-              "name": "방송",
-              "color": "#F4BDA6"
-            },
-            "allDay": false,
-            "startAt": "2026-12-30T11:50:00Z"
-          },
-          {
-            "id": "6b1ff66923e427634b1f403b",
-            "title": "2026 MBC 가요대제전",
-            "label": {
-              "id": "67ad882c12f28a75033a8c28",
-              "name": "공연",
-              "color": "#A0DEEF"
-            },
-            "allDay": false,
-            "startAt": "2026-12-31T11:50:00Z"
-          },
           {
             "id": "6b30d74c7d80b527df5a9a1d",
             "title": "MBC <전지적 참견 시점>",
@@ -622,12 +401,6 @@
         ],
         "months": [
           {
-            "month": "2026-12",
-            "stale": false,
-            "error": null,
-            "empty": false
-          },
-          {
             "month": "2027-01",
             "stale": false,
             "error": null,
@@ -644,21 +417,27 @@
             "stale": false,
             "error": null,
             "empty": false
+          },
+          {
+            "month": "2027-04",
+            "stale": false,
+            "error": null,
+            "empty": false
           }
         ]
       },
-      "checkedAt": "2026-12-31T07:53:08.651Z",
+      "checkedAt": "2026-12-31T16:17:55.281Z",
       "stale": false,
       "error": null
     }
   ],
   "refresh": {
-    "attemptedAt": "2026-12-31T07:53:08.587Z",
-    "completedAt": "2026-12-31T07:53:12.561Z",
+    "attemptedAt": "2026-12-31T16:17:55.249Z",
+    "completedAt": "2026-12-31T16:17:57.760Z",
     "mode": "scheduled",
     "intervalMinutes": 30,
     "freshnessMinutes": 90,
-    "nextCheckAt": "2026-12-31T08:23:12.561Z",
+    "nextCheckAt": "2026-12-31T16:47:57.760Z",
     "hasErrors": false,
     "persistenceError": null
   }
